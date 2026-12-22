@@ -3,65 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Dream Cars </title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Dream Cars brings together the world's finest luxury automobiles. Explore the collection and get in touch.">
+    <title>Dream Cars | Luxury Car Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <div>
-        <div id="Heading">
-    <h1> Hi! Welcome to our website </h1>
-</div>
+<body ontouchstart="">
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#top">Dream Cars</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <div id="Discover"><h2> Discover <span> Your Dream Car Today </span></h2></div>
-    <div class="Collection"><p> Our Collection </p></div>
-    <div class="car-container">
-    <div class="car">
-        <img src="./images/rolls royce phantom.avif" alt="Rolls-Royce Phantom">
-        <h3> Rolls Royce Phantom </h3>
-    </div>
-    <div class="car">
-        <img src="./images/bentley.jpg" alt=" Bentley Continental GT ">
-        <h3> Bentley Continental GT </h3>
-    </div>
-    <div class="car">
-        <img src="./images/mercedes.jpg" alt="mercedes-benz s-class ">
-        <h3> Mercedes-Benz S-class </h3>
-    </div>
-    <div class="car">
-        <img src="./images/bmw.jpg" alt="BMW 7 Series">
-        <h3> BMW 7 Series </h3>
-    </div>
-    <div class="car">
-        <img src="./images/audi.jpg" alt="Audi A8">
-        <h3> Audi A8 </h3>
-    </div>
-    <div class="car">
-        <img src="./images/lexus.jpg" alt="Lexus LS">
-        <h3> Lexus LS </h3>
-    </div>
-    <div class="About">
-        <p> About Us: </p>
-        <P class="Conclusion"> We bring together the world's finest luxury automobiles, combining elegance, performance, and innovation in one place.</P>
-    </div>
-    <div class="contact">
-       <h2> Contact Us </h2>
-        <form>
-            <input type="text"
-            placeholder="Your Name">
-            <br><br>
-            <input type="text"
-            placeholder="Email Address"><br><br>
-            <input type="tel"
-            placeholder="Phone Number"><br><br>
-            <input type="text"
-            placeholder="Address"><br><br>
-            <button> Submit </button>
-            <br><br>
-        </form>
-    </div>
-        
-</div>
-</div>
+    <main id="top">
+        <section class="hero">
+            <div class="container">
+                <p class="eyebrow">Luxury automobiles</p>
+                <h1>Discover <span class="accent">Your Dream Car</span> Today</h1>
+                <p class="hero-text">Explore the finest luxury cars, all in one place.</p>
+                <a class="button" href="#collection">View Collection</a>
+            </div>
+        </section>
+
+        <section class="section" id="collection">
+            <div class="container">
+                <h2 class="section-title">Our Collection</h2>
+                <div class="car-grid">
+                    <article class="car">
+                        <img src="./images/rolls%20royce%20phantom.avif" alt="Rolls-Royce Phantom" width="800" height="500" loading="lazy">
+                        <h3>Rolls-Royce Phantom</h3>
+                    </article>
+                    <article class="car">
+                        <img src="./images/bentley.jpg" alt="Bentley Continental GT" width="800" height="500" loading="lazy">
+                        <h3>Bentley Continental GT</h3>
+                    </article>
+                    <article class="car">
+                        <img src="./images/mercedes.jpg" alt="Mercedes-Benz S-Class" width="800" height="500" loading="lazy">
+                        <h3>Mercedes-Benz S-Class</h3>
+                    </article>
+                    <article class="car">
+                        <img src="./images/bmw.jpg" alt="BMW 7 Series" width="800" height="500" loading="lazy">
+                        <h3>BMW 7 Series</h3>
+                    </article>
+                    <article class="car">
+                        <img src="./images/audi.jpg" alt="Audi A8" width="800" height="500" loading="lazy">
+                        <h3>Audi A8</h3>
+                    </article>
+                    <article class="car">
+                        <img src="./images/lexus.jpg" alt="Lexus LS" width="800" height="500" loading="lazy">
+                        <h3>Lexus LS</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <div class="about-box">
+                    <h2 class="section-title">About Us</h2>
+                    <p class="about-text">We bring together the world's finest luxury automobiles, combining elegance, performance, and innovation in one place.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <form class="contact-form">
+                    <div class="field">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Email Address" autocomplete="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Phone Number" autocomplete="tel">
+                    </div>
+                    <div class="field">
+                        <label for="address">Address</label>
+                        <input type="text" id="address" name="address" placeholder="Address" autocomplete="street-address">
+                    </div>
+                    <button class="button" type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; Dream Cars. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
